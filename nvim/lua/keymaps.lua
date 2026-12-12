@@ -28,3 +28,4 @@ keymap("n", "N", "Nzzzv")
 
 keymap("n", "<leader>ll", vim.pack.update, { desc = "Update packages" })
 keymap("n", "<leader>ex", "<cmd>Ex %:p:h<CR>", { desc = "Open netrw in the current file's folder" })
+keymap('n', '-', '<Plug>(nvim-dir-up)')
