@@ -45,6 +45,7 @@ vim.lsp.enable({
     "emmet_language_server",
     "jsonls",
     "kdl_lsp",
+    "ts_ls",
 })
 
 vim.filetype.add({
