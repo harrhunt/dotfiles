@@ -4,11 +4,12 @@ config_version = 20
 auto_hide = true
 background_opacity = 0.8
 compositor_blur = false
-end = [ "tray", "network", "bluetooth", "volume", "brightness", "battery", "control-center", "session" ]
+center = [ "network", "clock", "media" ]
+end = [ "tray", "bluetooth", "volume", "brightness", "battery", "control-center", "session" ]
+start = [ "launcher", "wallpaper", "wallhaven", "workspaces", "clipboard", "notifications", "bar" ]
 icon_color = "primary"
 radius = 48
 reserve_space = false
-start = [ "launcher", "wallpaper", "wallhaven", "workspaces", "clipboard", "notifications", "media", "bar" ]
 widget_spacing = 10
 
     [bar.default.dead_zone.actions]
