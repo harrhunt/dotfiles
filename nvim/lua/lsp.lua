@@ -3,7 +3,7 @@ local augroup = vim.api.nvim_create_augroup
 
 local geodmangroup = augroup('geodman', {})
 
-vim.diagnostic.config({ jump = { float = true } })
+vim.diagnostic.config({ jump = { on_jump = vim.diagnostic.open_float } })
 
 autocmd('LspAttach', {
     group = geodmangroup,
