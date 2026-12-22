@@ -28,6 +28,9 @@ mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-rainbow"
 
+[widget.clock]
+format = "{:%I:%M %p}"
+
 [wallpaper]
 directory = "/home/geodman/.local/share/wallpapers"
 
